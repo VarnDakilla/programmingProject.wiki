@@ -1,1 +1,2 @@
 Welcome to the programmingProject wiki!
+My game will be where the player starts in a safe zone probably the bottom of each screen and once a key is pressed ther player will move up down left right. There will be passing objects where if the player is touched by the object they will be transported back to the safe zone where all progress of the game will be lost. The progress will be if the player makes its way to the top then it will be transported back to the safe zone but more objects will appear this will continue to happen until player gets hit by an object.
